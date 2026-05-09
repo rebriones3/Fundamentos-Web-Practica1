@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Buscar</title>
+  </head>
+
+  <body style="background-color: #f2f2f2; font-family: Arial">
+    <header style="background-color: lightblue; text-align: center">
+      <h1 style="color: darkblue">Busqueda</h1>
+    </header>
+    <nav style="background-color: lightgray">
+      <a href="../../index.html" style="color: blue"> Inicio </a> |
+
+      <a href="../horario/horario.html" style="color: green"> Horario </a> |
+
+      <a href="../contacto/contacto.html" style="color: brown"> Contacto </a> |
+
+      <a href="../multimedia/multimedia.html" style="color: purple">
+        Multimedia
+      </a>
+      |
+
+      <a href="#" style="color: red"> Buscar </a>
+    </nav>
+
+    <main>
+      <p style="font-size: 18px; color: #333">
+        Utiliza este formulario para buscar temas de interés dentro del sitio.
+      </p>
+
+      <h2 style="color: darkgreen">Formulario de búsqueda</h2>
+
+      <form style="background-color: white; width: 300px">
+        <label for="tema" style="color: navy"> Tema: </label>
+
+        <input
+          type="text"
+          id="tema"
+          name="tema"
+          placeholder="Escribe tu tema"
+          style="border: 1px solid gray"
+        />
+
+        <br /><br />
+
+        <label for="categoria" style="color: darkred"> Categoría: </label>
+
+        <input
+          type="text"
+          id="categoria"
+          name="categoria"
+          placeholder="Escribe la categoria"
+          required
+          maxlength="9"
+          style="border: 1px solid gray"
+        />
+
+        <br /><br />
+
+        <button type="submit" style="background-color: blue; color: white">
+          Buscar
+        </button>
+      </form>
+      
+      <h2>Formulario de Inicio de sesion</h2>
+      <form method="post" action="#">
+        <label for="usuario">Usuario:</label>
+        <input 
+        type="text"
+        id="usuario"
+        name="usuario"
+        placeholder="Escribe el usuario"
+        required
+        maxlength="8"
+        />
+      </br>
+        <label for="contraseña">Contraseña:</label>
+        <input
+        type="password"
+        id="contraseña"
+        name="contraseña"
+        placeholder="Escribe la contraseña"
+        required
+        />
+        
+        <button type="submit"> Buscar </button>
+
+      </form>
+      <h2>Formulario</h2>
+      <form method="get" action="#" style="background-color: #f2f2f2;">
+        <label for="materia">Materia:</label>
+        <input 
+        type="text"
+        id="materia"
+        name="materia"
+        placeholder="Escribe la materia"
+        required
+        maxlength="15"
+        />
+
+        <br>
+        <label for="Fecha">Horario:</label>
+        <input 
+        type="date"
+        id="Fecha"
+        name="Fecha"
+        placeholder="Escribe el horario"
+        required
+
+        />
+        <br>
+
+        <label for="Hora">Hora:</label>
+
+
+         <input 
+        type="time"
+        id="Hora"
+        name="Hora"
+        placeholder="Escribe la hora"
+        required
+        />
+        <br>
+
+        <button type="submit">Agregar</button>
+
+      </form>
+
+    <form method="post" action="#">
+      <h2>Formulario Select</h2>
+      <label for="asignatura">Asignatura</label>
+      <select id="asignatura" name="asignatura" required style="background:pink;">
+        <option value="">Seleccionar la asignatura</option>
+        <option value="Programacion">Programacion</option>
+        <option value="Redes">Redes</option>
+      </select>
+
+      <label for="hora">Hora</label>
+        <input 
+        type="time"
+        id="Hora"
+        name="Hora"
+        min="8:00"
+        max="10:00"
+        required
+        />
+        
+
+      <br>
+
+       <button type="submit">Selecionar</button>
+
+    </form>
+    </main>
+
+    <footer style="background-color: black; color: white; text-align: center">
+      <p>Creado por Ruth Estefany Briones Moreira</p>
+
+      <p>Clase de Fundamentos Web - HTML semántico</p>
+    </footer>
+  </body>
+</html>
