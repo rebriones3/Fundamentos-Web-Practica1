@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+  </head>
+
+  <body style="background-color: #f2f2f2; font-family: Arial">
+    <header
+      style="
+        background: darkblue;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      "
+    >
+      <h1>Bienvenidos</h1>
+
+      <p>A la Pagina Web de Estefany Briones</p>
+    </header>
+
+    <main>
+      <section style="background: white; padding: 20px; margin: 30px; width: 50%; margin-left: auto; margin-right: auto">
+        <h2 style="color: darkblue">Login</h2>
+
+        <form action="../../index.html" method="post">
+          <label style="font-size: 18px"> Correo electrónico </label>
+
+          <br /><br />
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Ingrese su correo"
+            required
+            style="padding: 10px"
+          />
+
+          <br /><br />
+
+          <label style="font-size: 18px"> Contraseña </label>
+
+          <br /><br />
+
+          <input
+            type="password"
+            name="password"
+            placeholder="Ingrese su contraseña"
+            required
+            minlength="8"
+            maxlength="16"
+            pattern="(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&.#_-])[A-Za-z\d@$!%*?&.#_-]{8,16}"
+            title="Debe incluir letras, números y al menos un carácter especial."
+            style="padding: 10px"
+          />
+
+          <br /><br />
+
+          <button
+            type="submit"
+            style="background: darkblue; color: white; padding: 10px"
+          >
+            Iniciar sesión
+          </button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

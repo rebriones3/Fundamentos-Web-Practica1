@@ -6,42 +6,152 @@
   </head>
 
   <body style="background-color: #f2f2f2; font-family: Arial">
-    <header style="background-color: lightblue; text-align: center">
-      <h1 style="color: darkblue">Mi Horario Académico</h1>
+    <header
+      style="
+        background: darkblue;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      "
+    >
+      <h1>Mi Horario Académico</h1>
+
+      <p>Organización semanal de clases</p>
     </header>
 
-    <nav style="background-color: lightgray">
-      <a href="../../index.html" style="color: blue"> Inicio </a>
+    <nav style="background: blue; padding: 15px; text-align: center">
+      <a href="../../index.html" style="color: white; margin: 10px"> Inicio </a>
 
-      <a href="#" style="color: green"> Horario </a>
+      <a href="#" style="color: white; margin: 10px"> Horario </a>
 
-      <a href="../contacto/contacto.html" style="color: brown"> Contacto </a>
+      <a href="../contacto/contacto.html" style="color: white; margin: 10px">
+        Contacto
+      </a>
 
-      <a href="../multimedia/multimedia.html" style="color: purple">
+      <a
+        href="../multimedia/multimedia.html"
+        style="color: white; margin: 10px"
+      >
         Multimedia
       </a>
 
-      <a href="../buscar/buscar.html" style="color: red"> Buscar </a>
+      <a href="../buscar/buscar.html" style="color: white; margin: 10px">
+        Buscar
+      </a>
+
+      <a
+        href="../formularios/formulario.html"
+        style="color: white; margin: 10px"
+      >
+        Formularios
+      </a>
     </nav>
 
-    <main>
-      <p style="font-size: 18px; color: #333">
-        Este es el horario mas complejo que me ha tocado en todos los semestres
-        que han pasado.
-      </p>
+    <main style="width: 80%; margin: auto; margin-top: 30px">
+      <section style="background: white; padding: 20px; margin-bottom: 20px">
+        <h2 style="color: darkblue">Registro de horario</h2>
 
-      <section>
-        <h2 style="color: darkgreen">Horario de Clases</h2>
+        <form method="post" action="#">
+          <label for="materia"> Materia </label>
 
-        <p style="text-align: center; color: gray">
-          Distribución semanal de mis actividades académicas
+          <br /><br />
+
+          <input
+            type="text"
+            id="materia"
+            name="materia"
+            placeholder="Ingrese la materia"
+            required
+            maxlength="20"
+          />
+
+          <br /><br />
+
+          <label for="fecha"> Fecha </label>
+
+          <br /><br />
+
+          <input type="date" id="fecha" name="fecha" required />
+
+          <br /><br />
+
+          <label for="hora"> Hora </label>
+
+          <br /><br />
+
+          <input type="time" id="hora" name="hora" required />
+
+          <br /><br />
+
+          <button
+            type="submit"
+            style="background: darkblue; color: white; padding: 10px"
+          >
+            Agregar
+          </button>
+        </form>
+      </section>
+
+      <section style="background: white; padding: 20px; margin-bottom: 20px">
+        <h2 style="color: darkblue">Selección de asignatura</h2>
+
+        <form method="post" action="#">
+          <label for="asignatura"> Asignatura </label>
+
+          <br /><br />
+
+          <select id="asignatura" name="asignatura" required>
+            <option value="">Seleccione una asignatura</option>
+
+            <option value="Programacion">Programación</option>
+
+            <option value="Redes">Redes</option>
+          </select>
+
+          <br /><br />
+
+          <label for="hora2"> Hora </label>
+
+          <br /><br />
+
+          <input
+            type="time"
+            id="hora2"
+            name="hora2"
+            min="08:00"
+            max="10:00"
+            required
+          />
+
+          <br /><br />
+
+          <button
+            type="submit"
+            style="background: darkblue; color: white; padding: 10px"
+          >
+            Seleccionar
+          </button>
+        </form>
+      </section>
+      <section style="background: white; padding: 20px; margin-bottom: 20px">
+        <p style="color: gray">
+          Este es el horario más complejo que me ha tocado en todos los
+          semestres.
+        </p>
+      </section>
+
+      <section style="background: white; padding: 20px; margin-bottom: 20px">
+        <h2 style="color: darkblue">Horario de Clases</h2>
+
+        <p style="color: gray">
+          Distribución semanal de mis actividades académicas.
         </p>
 
         <table
           border="1"
           style="background-color: white; text-align: center; width: 100%"
         >
-          <thead style="background-color: lightblue">
+          <thead style="background-color: #d9e8ff">
             <tr>
               <th>Hora</th>
               <th>Lunes</th>
@@ -137,10 +247,16 @@
       </section>
     </main>
 
-    <footer style="background-color: black; color: white; text-align: center">
-      <p>Creado por Ruth Estefany Briones Moreira</p>
-
-      <p>Clase de Fundamentos Web - HTML semántico</p>
+    <footer
+      style="
+        background: darkblue;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+      "
+    >
+      <p>Laboratorio 1 - Desarrollo Web - Ruth Estefany Briones Moreira</p>
     </footer>
   </body>
 </html>

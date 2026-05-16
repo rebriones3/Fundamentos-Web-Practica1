@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buzón de Sugerencias</title>
+</head>
+
+<body style="font-family: Arial; background: #f2f2f2">
+
+<header style="background: darkblue; color: white; padding: 20px; text-align: center;">
+    <h1>Buzón de Sugerencias</h1>
+    <p>Comparte tus ideas y sugerencias para mejorar nuestro sitio.</p>
+</header>
+
+<nav style="background: blue; padding: 15px; text-align: center">
+    <a href="../../index.html" style="color: white; margin: 10px">Inicio</a>
+    <a href="../horario/horario.html" style="color: white; margin: 10px">Horario</a>
+    <a href="../contacto/contacto.html" style="color: white; margin: 10px">Contacto</a>
+
+    <a href="#" style="color: white; margin: 10px" aria-current="page">Multimedia</a>
+
+    <a href="../buscar/buscar.html" style="color: white; margin: 10px">Buscar</a>
+    <a href="../formularios/formulario.html" style="color: white; margin: 10px">Formularios</a>
+</nav>
+
+<main>
+    <article>
+        <section>
+            <h2>Envío de sugerencias</h2>
+            <p>Escribe tu opinión o idea para mejorar la plataforma.</p>
+        </section>
+
+        <section>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Formulario de sugerencias</legend>
+
+                    <label for="sugerencia">Tu sugerencia:</label><br>
+                    <textarea 
+                        id="sugerencia" 
+                        name="sugerencia" 
+                        rows="6" 
+                        cols="50" 
+                        placeholder="Escribe aquí tu sugerencia..." 
+                        required>
+                    </textarea>
+
+                    <br><br>
+
+                    <label for="tipo">Tipo de sugerencia:</label><br>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="mejora">Mejora</option>
+                        <option value="error">Error</option>
+                        <option value="diseño">Diseño</option>
+                    </select>
+
+                    <br><br>
+
+                    <input type="submit" value="Enviar Sugerencia">
+                </fieldset>
+            </form>
+        </section>
+    </article>
+</main>
+
+<footer
+      style="
+        background: darkblue;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+      "
+    >
+      <p>
+        Laboratorio 1 - Desarrollo Web - Ruth Estefany Briones Moreira -
+        15/09/2024
+      </p>
+    </footer>
+
+</body>
+</html>

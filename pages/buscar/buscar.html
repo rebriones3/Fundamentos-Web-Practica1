@@ -6,158 +6,168 @@
   </head>
 
   <body style="background-color: #f2f2f2; font-family: Arial">
-    <header style="background-color: lightblue; text-align: center">
-      <h1 style="color: darkblue">Busqueda</h1>
+    <header
+      style="
+        background: darkblue;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      "
+    >
+      <h1>Queremos saber acerca de ti</h1>
+
+      <p>Completa el siguiente formulario para ayudarnos a conocerte mejor.</p>
     </header>
-    <nav style="background-color: lightgray">
-      <a href="../../index.html" style="color: blue"> Inicio </a> |
 
-      <a href="../horario/horario.html" style="color: green"> Horario </a> |
+    <nav style="background: blue; padding: 15px; text-align: center">
+      <a href="../../index.html" style="color: white; margin: 10px"> Inicio </a>
 
-      <a href="../contacto/contacto.html" style="color: brown"> Contacto </a> |
+      <a href="../horario/horario.html" style="color: white; margin: 10px">
+        Horario
+      </a>
 
-      <a href="../multimedia/multimedia.html" style="color: purple">
+      <a href="../contacto/contacto.html" style="color: white; margin: 10px">
+        Contacto
+      </a>
+
+      <a
+        href="../multimedia/multimedia.html"
+        style="color: white; margin: 10px"
+      >
         Multimedia
       </a>
-      |
 
-      <a href="#" style="color: red"> Buscar </a>
+      <a href="#" style="color: white; margin: 10px"> Buscar </a>
+
+      <a
+        href="../formularios/formulario.html"
+        style="color: white; margin: 10px"
+      >
+        Formularios
+      </a>
     </nav>
 
     <main>
-      <p style="font-size: 18px; color: #333">
-        Utiliza este formulario para buscar temas de interés dentro del sitio.
-      </p>
+      <section style="background: white; padding: 20px; margin-bottom: 20px">
+        <p style="color: gray">
+          Utiliza este formulario para buscar temas de interés dentro del sitio.
+        </p>
+      </section>
 
-      <h2 style="color: darkgreen">Formulario de búsqueda</h2>
+      <section style="background: white; padding: 20px; margin-bottom: 20px">
+        <h2 style="color: darkblue">Formulario de Gustos Personales</h2>
 
-      <form style="background-color: white; width: 300px">
-        <label for="tema" style="color: navy"> Tema: </label>
+        <form action="#" method="get">
+          <fieldset>
+            <legend>Preferencias personales</legend>
 
-        <input
-          type="text"
-          id="tema"
-          name="tema"
-          placeholder="Escribe tu tema"
-          style="border: 1px solid gray"
-        />
+            <label for="provincia">Provincia donde vives:</label><br />
+            <input type="text" id="provincia" name="provincia" required/><br /><br />
 
-        <br /><br />
+            <label for="sector">Sector donde vives:</label><br />
+            <input type="text" id="sector" name="sector" required/><br /><br />
 
-        <label for="categoria" style="color: darkred"> Categoría: </label>
+            <label for="pais">País que te gustaría visitar:</label><br />
+            <input type="text" id="pais" name="pais" required />
+          </fieldset>
 
-        <input
-          type="text"
-          id="categoria"
-          name="categoria"
-          placeholder="Escribe la categoria"
-          required
-          maxlength="9"
-          style="border: 1px solid gray"
-        />
+          <fieldset>
+            <legend>Color Favorito</legend>
 
-        <br /><br />
+            <input type="radio" id="azul" name="color" value="Azul" required />
+            <label for="azul">Azul</label><br />
 
-        <button type="submit" style="background-color: blue; color: white">
-          Buscar
-        </button>
-      </form>
-      
-      <h2>Formulario de Inicio de sesion</h2>
-      <form method="post" action="#">
-        <label for="usuario">Usuario:</label>
-        <input 
-        type="text"
-        id="usuario"
-        name="usuario"
-        placeholder="Escribe el usuario"
-        required
-        maxlength="8"
-        />
-      </br>
-        <label for="contraseña">Contraseña:</label>
-        <input
-        type="password"
-        id="contraseña"
-        name="contraseña"
-        placeholder="Escribe la contraseña"
-        required
-        />
-        
-        <button type="submit"> Buscar </button>
+            <input type="radio" id="rojo" name="color" value="Rojo" required/>
+            <label for="rojo">Rojo</label><br />
 
-      </form>
-      <h2>Formulario</h2>
-      <form method="get" action="#" style="background-color: #f2f2f2;">
-        <label for="materia">Materia:</label>
-        <input 
-        type="text"
-        id="materia"
-        name="materia"
-        placeholder="Escribe la materia"
-        required
-        maxlength="15"
-        />
+            <input type="radio" id="verde" name="color" value="Verde" required />
+            <label for="verde">Verde</label>
+          </fieldset>
 
-        <br>
-        <label for="Fecha">Horario:</label>
-        <input 
-        type="date"
-        id="Fecha"
-        name="Fecha"
-        placeholder="Escribe el horario"
-        required
+          <fieldset>
+            <legend>Comidas favoritas</legend>
 
-        />
-        <br>
+            <input type="checkbox" id="pizza" name="comida" value="Pizza" />
+            <label for="pizza">Pizza</label><br />
 
-        <label for="Hora">Hora:</label>
+            <input
+              type="checkbox"
+              id="hamburguesa"
+              name="comida"
+              value="Hamburguesa"
+            />
+            <label for="hamburguesa">Hamburguesa</label><br />
 
+            <input type="checkbox" id="sushi" name="comida" value="Sushi" />
+            <label for="sushi">Sushi</label>
+          </fieldset>
 
-         <input 
-        type="time"
-        id="Hora"
-        name="Hora"
-        placeholder="Escribe la hora"
-        required
-        />
-        <br>
+          <fieldset>
+            <legend>Preferencias de Diseño Web</legend>
+            <label for="tema"> Tema: </label>
 
-        <button type="submit">Agregar</button>
+            <input
+              type="text"
+              id="tema"
+              name="tema"
+              placeholder="Escribe un tema"
+              required
+              minlength="3"
+              maxlength="20"
+            />
+            <br /><br />
 
-      </form>
+            <label for="categoria"> Categoría </label> <br />
 
-    <form method="post" action="#">
-      <h2>Formulario Select</h2>
-      <label for="asignatura">Asignatura</label>
-      <select id="asignatura" name="asignatura" required style="background:pink;">
-        <option value="">Seleccionar la asignatura</option>
-        <option value="Programacion">Programacion</option>
-        <option value="Redes">Redes</option>
-      </select>
+            <select id="categoria" name="categoria" required>
+              <option value="">Seleccione una categoría</option>
 
-      <label for="hora">Hora</label>
-        <input 
-        type="time"
-        id="Hora"
-        name="Hora"
-        min="8:00"
-        max="10:00"
-        required
-        />
-        
+              <option value="Programacion">Programación</option>
 
-      <br>
+              <option value="Diseño">Diseño Web</option>
 
-       <button type="submit">Selecionar</button>
+              <option value="Multimedia">Multimedia</option>
+            </select>
 
-    </form>
+            <br /><br />
+
+            <label> Intereses </label> <br />
+
+            <input type="checkbox" id="html" name="intereses[]" value="HTML" />
+            <label for="html">HTML</label> <br />
+
+            <input type="checkbox" id="css" name="intereses[]" value="CSS" />
+            <label for="css">CSS</label> <br />
+
+            <input
+              type="checkbox"
+              id="javascript"
+              name="intereses[]"
+              value="JavaScript"
+            />
+            <label for="javascript">JavaScript</label>
+
+            <button
+              type="submit"
+              style="background: darkblue; color: white; padding: 10px"
+            >
+              Buscar
+            </button>
+          </fieldset>
+        </form>
+      </section>
     </main>
 
-    <footer style="background-color: black; color: white; text-align: center">
-      <p>Creado por Ruth Estefany Briones Moreira</p>
-
-      <p>Clase de Fundamentos Web - HTML semántico</p>
+    <footer
+      style="
+        background: darkblue;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+      "
+    >
+      <p>Laboratorio 1 - Desarrollo Web - Ruth Estefany Briones Moreira</p>
     </footer>
   </body>
 </html>
